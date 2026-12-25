@@ -1,0 +1,11 @@
+/* "Print" on an invoice prints only the invoice itself. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    background: none !important;
+  }
+}
